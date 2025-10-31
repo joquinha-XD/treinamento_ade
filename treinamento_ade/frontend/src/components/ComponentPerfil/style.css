@@ -1,0 +1,64 @@
+.component-perfil{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem 0;
+    height: 100vh;
+}
+
+.component-perfil img{
+    height: 7rem;
+    width: 7rem;
+}
+
+.component-perfil h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 0 2rem 1rem;
+    border-bottom: 2px solid #D97014;
+}
+
+.component-perfil div{
+    display: flex;
+}
+
+.likes{
+    display: flex;
+    flex-direction: column;
+    padding: 0 1rem;
+    align-items: center;
+}
+
+.likes h5{
+    margin: 0;
+    font-size: 2.5rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;   
+    text-align: center;
+}
+
+.likes p{
+    margin: 0;
+    font-size: 1.2rem;
+    max-width: 95%;
+    text-align: center;
+}
+
+.dislikes{
+    display: flex;
+    flex-direction: column;
+    padding: 0 1rem;
+    align-items: center;
+}
+
+.dislikes h5{
+    margin: 0;
+    font-size: 2.5rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;   
+    text-align: center;
+}
+
+.dislikes p{
+    margin: 0;
+    font-size: 1.2rem;
+    max-width: 95%;
+    text-align: center;
+}
